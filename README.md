@@ -60,3 +60,9 @@ This is why early, intent-based protection matters. You can read more about emer
 Final Thoughts
 
 QR codes aren't going away, and neither are the criminals who exploit them. The good news is that quishing becomes far less dangerous when alert employees are backed by technology that acts early. Treat every unexpected QR code with the same suspicion you would give an unknown link, and make sure your email defences can see what your people can't.
+
+### Explore More About Email Security
+
+Protect your organisation against evolving email threats with advanced security solutions from **[GlobalGuard](https://www.globalguard.com/)**.
+
+Discover how **[MailGuard](https://www.globalguard.com/mailguard)** helps strengthen your email security.

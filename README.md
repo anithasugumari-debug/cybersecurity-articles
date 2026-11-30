@@ -7,7 +7,7 @@ QR codes are everywhere: restaurant menus, parking meters, event tickets, and no
 
 What Is QR Code Phishing?
 
-QR code phishing, often called "quishing," works like traditional phishing with one twist. Instead of a clickable link, the email contains an image of a QR code. When the recipient scans it with their phone, they land on a fake login page or a site that installs malware.
+QR code phishing, often called "quishing," works like traditional phishing with one twist. Instead of a clickable link, the email contains an image of a QR code. When the recipient scans it with their phone, they land on a fake login page or a site that installs malware. **[GlobalGuard](https://www.globalguard.com/)**.
 
 Typical lures include:
 
